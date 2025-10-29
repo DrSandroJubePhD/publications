@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Publications by Sandro Jube, Ph.D.—peer-reviewed articles, book chapters, and links to full texts.">
+  <title>Sandro Jube, Ph.D. — Publications</title>
+  <style>
+    :root { --teal: #007B7B; --bg: #f9fafa; --ink: #222; }
+    html { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: inherit; }
+    body {
+      font-family: "Segoe UI", Calibri, system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      margin: 0;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 2rem 1rem; }
+    header { margin-bottom: 1rem; }
+    h1, h2, h3 { color: var(--teal); line-height: 1.2; }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover, a:focus { text-decoration: underline; }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,.06);
+      padding: 1.25rem;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--teal);
+      color: #fff;
+      padding: .6rem .9rem;
+      border-radius: 8px;
+      font-weight: 600;
+      margin: .25rem 0 1rem 0;
+    }
+    .cta:focus { outline: 3px solid #004f4f; outline-offset: 2px; }
+    details {
+      background: #fff;
+      border-radius: 8px;
+      margin: .75rem 0;
+      box-shadow: 0 1px 6px rgba(0,0,0,.06);
+      border-left: 4px solid var(--teal);
+    }
+    summary {
+      list-style: none;
+      cursor: pointer;
+      padding: .8rem 1rem;
+      font-weight: 700;
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary .chev { transition: transform .2s ease; }
+    details[open] summary .chev { transform: rotate(90deg); }
+    ul.publist { list-style: none; padding: 0 1rem 1rem 1rem; margin: 0; }
+    .pub {
+      margin: .5rem 0 .75rem 0;
+      padding: .5rem .75rem;
+      border-left: 4px solid var(--teal);
+      border-radius: 6px;
+      background: #fff;
+      box-shadow: 0 1px 4px rgba(0,0,0,.05);
+    }
+    .links { margin-top: .35rem; font-size: .95rem; }
+    .links a { margin-right: .6rem; }
+    .controls {
+      display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin: .5rem 0 1rem 0;
+    }
+    .controls label { font-weight: 600; }
+    select, button {
+      padding: .45rem .6rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background: #fff;
+      font-size: 0.95rem;
+    }
+    button {
+      background: var(--teal); color: #fff; border-color: transparent; cursor: pointer; font-weight: 600;
+    }
+    button:focus, select:focus { outline: 3px solid #004f4f; outline-offset: 2px; }
+    footer { margin-top: 2rem; font-size: .9rem; color: #444; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .skip-link { position: absolute; left: -9999px; }
+    .skip-link:focus {
+      left: 1rem; top: 1rem; z-index: 1000;
+      background: #fff; border: 2px solid var(--teal);
+      padding: .5rem .75rem; border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="wrap">
+    <header>
+      <h1 id="site-title">Sandro Jube, Ph.D. — Publications</h1>
+      <p>
+        <a class="cta" href="https://scholar.google.com/citations?hl=en&user=23D2MDEAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Open Google Scholar profile in a new tab">
+          View All Publications on Google Scholar
+        </a>
+      </p>
+    </header>
+
+    <main id="main" class="card" aria-labelledby="peer-reviewed">
+      <div class="controls" role="region" aria-label="Filter publications by year">
+        <label for="yearFilter">Filter by year:</label>
+        <select id="yearFilter" name="yearFilter" aria-describedby="yearHelp">
+          <option value="all" selected>All years</option>
+          <option>2017</option>
+          <option>2015</option>
+          <option>2013</option>
+          <option>2012</option>
+          <option>2011</option>
+          <option>2010</option>
+          <option>2009</option>
+          <option>2008</option>
+          <option>2007</option>
+        </select>
+        <button id="resetFilter" type="button" aria-label="Reset year filter">Reset</button>
+        <span id="yearHelp" class="sr-only">Choose a year to show publications from that year only.</span>
+      </div>
+
+      <h2 id="peer-reviewed">Peer‑Reviewed Articles</h2>
+
+      <!-- Accordion groups by year -->
+      <section aria-label="Publications grouped by year">
+        <!-- 2017 -->
+        <details class="year-group" data-year="2017" open>
+          <summary><span class="chev">▶</span> 2017</summary>
+          <ul class="publist">
+            <li class="pub">
+              Pellegrini L, Xue J, Larson D, Pastorino S, <strong>Jube S</strong>, Forest KH, Saad‑Jube ZS, Napolitano A, Pagano I, Negi VS, Bianchi ME, Morris P, Pass HI, Gaudino G, Carbone M, Yang H. (2017).
+              <em>HMGB1 targeting by ethyl pyruvate suppresses malignant phenotype of human mesothelioma.</em> Oncotarget.
+              <div class="links">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5410252/" target="_blank" rel="noopener noreferrer">Free full text (PMC)</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/28186988/" target="_blank" rel="noopener noreferrer">PubMed</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 2015 -->
+        <details class="year-group" data-year="2015" open>
+          <summary><span class="chev">▶</span> 2015</summary>
+          <ul class="publist">
+            <li class="pub">
+              Yang H, Pellegrini L, Napolitano A, Giorgic C, <strong>Jube S</strong>, Preti A, Jennings C, de Marchis F, Flores EG, Larson D, Pagano I, Tanji M, Powers A, Gaudino G, Pastorino S, Pass HI, Kanodia S, Pinton P, Klessig DF, Bianchi M, Carbone M. (2015).
+              <em>Aspirin delays tumor growth by targeting High‑Mobility Group Box 1 protein.</em> Cell Death &amp; Disease.
+              <div class="links">
+                <a href="https://www.nature.com/articles/cddis2015153" target="_blank" rel="noopener noreferrer">Publisher</a>
+              </div>
+            </li>
+            <li class="pub">
+              Wan L, Liu R, Ye P, Wong C, Chen G‑Y, Zhou P, Sakabe K, Zheng X, Wu W, Zhang P, Jiang T, Bassetti MF, <strong>Jube S</strong>, Sun Y, Zhang Y, Zheng P, Liu Y. (2015).
+              <em>Intracellular CD24 disrupts ARF–NPM interaction and enables mutational and viral oncogene‑mediated p53 inactivation.</em> Nature Communications 6:5909.
+              <div class="links">
+                <a href="https://www.nature.com/articles/ncomms6909" target="_blank" rel="noopener noreferrer">Publisher</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/25600590/" target="_blank" rel="noopener noreferrer">PubMed</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 2013 -->
+        <details class="year-group" data-year="2013" open>
+          <summary><span class="chev">▶</span> 2013</summary>
+          <ul class="publist">
+            <li class="pub">
+              Qi F, Okimoto G, <strong>Jube S</strong>, Napolitano A, Pass HI, Laczko R, DeMay RM, Khan G, Tiirikainen M, Yang H, Gaudino G, Carbone M. (2013).
+              <em>Continuous exposure to chrysotile asbestos can cause transformation of human mesothelial cells via HMGB1 and TNF‑α signaling.</em> American Journal of Pathology 183(5):1654–1666.
+              <div class="links">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3814524/" target="_blank" rel="noopener noreferrer">Free full text (PMC)</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/24160326/" target="_blank" rel="noopener noreferrer">PubMed</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 2012 -->
+        <details class="year-group" data-year="2012" open>
+          <summary><span class="chev">▶</span> 2012</summary>
+          <ul class="publist">
+            <li class="pub">
+              Rivera Z, Ferrone S, Wang X, <strong>Jube S</strong>, Yang H, Gaudino G, Carbone M. (2012).
+              <em>CSPG4 as a Target of Antibody‑Based Immunotherapy for Malignant Mesothelioma.</em> Clinical Cancer Research 18(19):5352–5363.
+              <div class="links">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3463742/" target="_blank" rel="noopener noreferrer">Free full text (PMC)</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/22893632/" target="_blank" rel="noopener noreferrer">PubMed</a>
+              </div>
+            </li>
+            <li class="pub">
+              <strong>Jube S</strong>, Rivera Z, Bianchi ME, Powers A, Wang E, Pagano I, Pass HI, Gaudino G, Carbone M, Yang H. (2012).
+              <em>Cancer cell secretion of the DAMP protein HMGB1 supports progression in malignant mesothelioma.</em> Cancer Research 72(13):3290–3301.
+              <div class="links">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3389268/" target="_blank" rel="noopener noreferrer">Free full text (PMC)</a>
+                <a href="https://aacrjournals.org/cancerres/article/72/13/3290/575961" target="_blank" rel="noopener noreferrer">Publisher</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 2011 -->
+        <details class="year-group" data-year="2011" open>
+          <summary><span class="chev">▶</span> 2011</summary>
+          <ul class="publist">
+            <li class="pub">
+              Carbone M, Baris YI, Bertino P, Brass B, Comertpay S, Dogan AU, Gaudino G, <strong>Jube S</strong>, Kanodia S, Lockey J, Partridge CR, Pass HI, Rivera Z, Ryan PH, Steele IM, Tuncer M, Way S, Yang H, Miller A. (2011).
+              <em>Erionite exposure in North Dakota and in the Turkish villages with mesothelioma.</em> PNAS 108(33):13618–13623.
+              <div class="links">
+                <a href="https://www.pnas.org/doi/10.1073/pnas.1105887108" target="_blank" rel="noopener noreferrer">Publisher</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/21788493/" target="_blank" rel="noopener noreferrer">PubMed</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 2010 -->
+        <details class="year-group" data-year="2010" open>
+          <summary><span class="chev">▶</span> 2010</summary>
+          <ul class="publist">
+            <li class="pub">
+              Yang H, Rivera Z, <strong>Jube S</strong>, Nasu M, Bertino P, Venkata CG, Franzoso G, Lotze MT, Krausz T, Pass HI, Bianchi ME, Carbone M. (2010).
+              <em>Programmed necrosis induced by asbestos in human mesothelial cells causes HMGB1 release and resultant inflammation.</em> PNAS 107(28):12611–12616.
+              <div class="links">
+                <a href="https://www.pnas.org/doi/10.1073/pnas.1006542107" target="_blank" rel="noopener noreferrer">Publisher</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/20616036/" target="_blank" rel="noopener noreferrer">PubMed</a>
+              </div>
+            </li>
+            <li class="pub">
+              Walton CB, <strong>Jube S</strong>, Schorlemmer A, Patek PQ, Zimmerman DH, Rosenthal KS, Borthakur D. (2010).
+              <em>Ex vivo stimulation assay for T‑cell responses for tuberculosis using LEAPS‑peptide heteroconjugates.</em> Current Trends in Microbiology 6:1–12.
+              <div class="links">
+                <a href="https://www.researchtrends.net/tia/title_issue.asp?id=41&in=0&type=&vn=6" target="_blank" rel="noopener noreferrer">Journal page</a>
+              </div>
+            </li>
+            <li class="pub">
+              <strong>Jube SLR</strong>, Borthakur D. (2010).
+              <em>Transgenic Leucaena leucocephala expressing the Rhizobium gene pydA encoding a meta‑cleavage dioxygenase shows reduced mimosine content.</em> Plant Physiology and Biochemistry 48(4):273–278.
+              <div class="links">
+                <a href="https://pubmed.ncbi.nlm.nih.gov/20138776/" target="_blank" rel="noopener noreferrer">PubMed</a>
+                <a href="https://www.sciencedirect.com/science/article/abs/pii/S0981942810000112" target="_blank" rel="noopener noreferrer">Publisher</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 2009 -->
+        <details class="year-group" data-year="2009" open>
+          <summary><span class="chev">▶</span> 2009</summary>
+          <ul class="publist">
+            <li class="pub">
+              <strong>Jube S</strong>, Borthakur D. (2009).
+              <em>Development of an Agrobacterium‑mediated transformation protocol for the tree‑legume Leucaena leucocephala using immature zygotic embryos.</em> Plant Cell, Tissue and Organ Culture 96(3):325–333.
+              <div class="links">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2798742/" target="_blank" rel="noopener noreferrer">Free full text (PMC)</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/20041041/" target="_blank" rel="noopener noreferrer">PubMed</a>
+              </div>
+            </li>
+            <li class="pub">
+              <strong>Jube S</strong>, Awaya J, Borthakur D. (2009).
+              <em>Expression of the Rhizobium pydA‑pydB fusion gene in Nicotiana tabacum confers resistance to the toxic aromatic compound 3‑hydroxy‑4‑pyridone.</em> Biologia Plantarum 53(2):355–359.
+              <div class="links">
+                <a href="https://link.springer.com/content/pdf/10.1007/s10535-009-0066-3.pdf" target="_blank" rel="noopener noreferrer">Full text (PDF)</a>
+                <a href="https://link.springer.com/article/10.1007/s10535-009-0066-3" target="_blank" rel="noopener noreferrer">Publisher</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 2008 -->
+        <details class="year-group" data-year="2008" open>
+          <summary><span class="chev">▶</span> 2008</summary>
+          <ul class="publist">
+            <li class="pub">
+              Walton CB, Inos ABH, Andres OA, <strong>Jube S</strong>, de Couet HG, Douglas JT, Patek PQ, Borthakur D. (2008).
+              <em>Immunization with hybrid recombinant Mycobacterium tuberculosis H37Rv proteins increases the TH1 cytokine response in mice following a pulmonary instillation of irradiated mycobacteria.</em> Vaccine 26(34):4396–4402.
+              <div class="links">
+                <a href="https://pubmed.ncbi.nlm.nih.gov/18585419/" target="_blank" rel="noopener noreferrer">PubMed</a>
+                <a href="https://www.sciencedirect.com/science/article/abs/pii/S0264410X08007597" target="_blank" rel="noopener noreferrer">Publisher</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 2007 -->
+        <details class="year-group" data-year="2007" open>
+          <summary><span class="chev">▶</span> 2007</summary>
+          <ul class="publist">
+            <li class="pub">
+              <strong>Jube S</strong>, Borthakur D. (2007).
+              <em>Expression of bacterial genes in transgenic tobacco: methods, applications and future prospects.</em> Electronic Journal of Biotechnology 10(3):452–467.
+              <div class="links">
+                <a href="https://www.ejbiotechnology.info/index.php/ejbiotechnology/article/view/v10n3-4" target="_blank" rel="noopener noreferrer">Journal page</a>
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2742426/" target="_blank" rel="noopener noreferrer">Free full text (PMC)</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+      </section>
+
+      <h2 id="chapters" style="margin-top:1.5rem;">Book Chapters</h2>
+      <section aria-label="Book chapters grouped by year">
+        <details class="year-group" data-year="2014" open>
+          <summary><span class="chev">▶</span> 2014</summary>
+          <ul class="publist">
+            <li class="pub">
+              Napolitano A, <strong>Jube S</strong>, Gaudino G, Carbone M, Yang H. (2014).
+              <em>Asbestos‑induced chronic inflammation and cancer.</em> In: Hiraku Y, Kawanishi S, Ohshima H (eds) Cancer and Inflammation Mechanisms: Chemical, Biological, and Clinical Aspects. John Wiley &amp; Sons, Inc.
+              <div class="links">
+                <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118826621.ch16" target="_blank" rel="noopener noreferrer">Wiley (chapter)</a>
+                <a href="https://onlinelibrary.wiley.com/doi/book/10.1002/9781118826621" target="_blank" rel="noopener noreferrer">Wiley (book)</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+        <details class="year-group" data-year="2006" open>
+          <summary><span class="chev">▶</span> 2006</summary>
+          <ul class="publist">
+            <li class="pub">
+              <strong>Jube S</strong>, Borthakur D. (2006).
+              <em>Recent advances in food biotechnology research.</em> In: Hui YH, Nip W‑K, Nollet LML, Paliyath G, Sahlstrøm S, Simpson BK (eds) Food Biochemistry and Food Processing. Blackwell Publishing, Oxford, U.K.
+              <div class="links">
+                <a href="https://www.wiley.com/en-us/Food%2BBiochemistry%2Band%2BFood%2BProcessing-p-x000405467" target="_blank" rel="noopener noreferrer">Wiley (book)</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Sandro Jube. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Update year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Filter logic
+    const filter = document.getElementById('yearFilter');
+    const resetBtn = document.getElementById('resetFilter');
+    const groups = Array.from(document.querySelectorAll('.year-group'));
+
+    function applyFilter(value) {
+      groups.forEach(g => {
+        const year = g.getAttribute('data-year');
+        if (value === 'all' || year === value) {
+          g.style.display = '';
+        } else {
+          g.style.display = 'none';
+        }
+      });
+      // If a year is selected, open just that accordion group
+      if (value !== 'all') {
+        groups.forEach(g => g.open = (g.getAttribute('data-year') === value));
+      }
+    }
+
+    filter.addEventListener('change', e => applyFilter(e.target.value));
+    resetBtn.addEventListener('click', () => {
+      filter.value = 'all';
+      applyFilter('all');
+    });
+  </script>
+</body>
+</html>
